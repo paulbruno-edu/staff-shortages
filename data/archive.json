@@ -1,6 +1,6 @@
 {
  "_readme": "Wayback Machine copies of the sources the dashboard cites, made by scripts/archive_sources.py. method: 'saved' = a fresh copy was made; 'existing copy' = a new save did not succeed (the site or the Archive's save service declined or timed out), so the most recent earlier copy is used; 'is an archived copy' = the citation itself is a Wayback copy; 'not archived' = no public copy was found (these sources are preserved privately); 'DOI (not archived)' = DOI citations keep their persistent links.",
- "updated": "2026-11-21",
+ "updated": "2026-11-28",
  "links": {
   "https://www.isbe.net/Pages/Unfilled-Positions-Archive.aspx": {
    "archive_url": "https://web.archive.org/web/20261010164735/https://www.isbe.net/Pages/Unfilled-Positions-Archive.aspx",
@@ -390,6 +390,26 @@
   "https://education.alaska.gov/forms/05-27-008.docx": {
    "archive_url": "https://web.archive.org/web/20261010173215/https://education.alaska.gov/forms/05-27-008.docx",
    "archived": "2026-10-10",
+   "method": "saved"
+  },
+  "https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/november-20,-2026-sbe-meeting/11-20-26%20III%20D%202025-26%20Educator%20Vacancy%20Data%20Collection%20Report%20Attachment.pdf": {
+   "archive_url": "https://web.archive.org/web/20261128153417/https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/november-20,-2026-sbe-meeting/11-20-26%20III%20D%202025-26%20Educator%20Vacancy%20Data%20Collection%20Report%20Attachment.pdf",
+   "archived": "2026-11-28",
+   "method": "saved"
+  },
+  "https://www.tn.gov/sbe/meetings/meetings-calendar/2026/11/20/november-20--2026-sbe-meeting.html": {
+   "archive_url": null,
+   "archived": null,
+   "method": "not archived"
+  },
+  "https://tnfirefly.com/news/teacher-vacancies-and-emergency-credentials-both-fell-last-school-year-state-report-shows": {
+   "archive_url": "https://web.archive.org/web/20261128154047/https://tnfirefly.com/news/teacher-vacancies-and-emergency-credentials-both-fell-last-school-year-state-report-shows",
+   "archived": "2026-11-28",
+   "method": "saved"
+  },
+  "https://nashvillebanner.com/2026/11/23/tennessee-education-board-postpones-vote/": {
+   "archive_url": "https://web.archive.org/web/20261128154200/https://nashvillebanner.com/2026/11/23/tennessee-education-board-postpones-vote/",
+   "archived": "2026-11-28",
    "method": "saved"
   },
   "https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/2025-sbe-meetings/november-21%2c-2025-sbe-meeting/11-21-25%20II%20D%20Educator%20Vacancy%20Report%202024-25%20Cover.pdf": {
@@ -913,14 +933,14 @@
    "method": "existing copy"
   },
   "https://www.yahoo.com/news/us/articles/facing-shortage-bus-drivers-pgcps-092943728.html": {
-   "archive_url": null,
-   "archived": null,
-   "method": "not archived"
+   "archive_url": "https://web.archive.org/web/20261128154942/https://www.yahoo.com/news/us/articles/facing-shortage-bus-drivers-pgcps-092943728.html",
+   "archived": "2026-11-28",
+   "method": "saved"
   },
   "https://www.bangordailynews.com/2026/11/20/bangor/bangor-education/maine-school-bus-driver-shortage-joam40zk0w/": {
-   "archive_url": null,
-   "archived": null,
-   "method": "not archived"
+   "archive_url": "https://web.archive.org/web/20261128155126/https://www.bangordailynews.com/2026/11/20/bangor/bangor-education/maine-school-bus-driver-shortage-joam40zk0w/",
+   "archived": "2026-11-28",
+   "method": "existing copy"
   },
   "https://www.wabi.tv/2026/11/16/driver-shortage-leads-route-disruption-bangor-students/": {
    "archive_url": "https://web.archive.org/web/20261121153342/https://www.wabi.tv/2026/11/16/driver-shortage-leads-route-disruption-bangor-students/",
@@ -965,6 +985,36 @@
   "https://chalkbeat.org/newyork/2026/11/18/nyc-school-bus-hearing-reveals-service-gaps": {
    "archive_url": "https://web.archive.org/web/20261121155126/https://www.chalkbeat.org/newyork/2026/11/18/nyc-school-bus-hearing-reveals-service-gaps/",
    "archived": "2026-11-21",
+   "method": "saved"
+  },
+  "https://wgme.com/news/crisis-in-the-classroom/augusta-schools-to-adopt-early-dismissal-policy-on-wednesdays-to-help-teachers": {
+   "archive_url": "https://web.archive.org/web/20261128155624/https://wgme.com/news/crisis-in-the-classroom/augusta-schools-to-adopt-early-dismissal-policy-on-wednesdays-to-help-teachers",
+   "archived": "2026-11-28",
+   "method": "saved"
+  },
+  "https://dailyinterlake.com/news/2026/nov/25/kalispell-public-schools-brings-bonuses-back-to-fill-pool-of-active-substitutes/": {
+   "archive_url": null,
+   "archived": null,
+   "method": "not archived"
+  },
+  "https://www.tn.gov/content/dam/tn/education/tdoe-communication-branding-manuals-and-materials/events/HC_Reducing%20Temp%20Teaching%20Permits%20and%20Expanding%20the%20Licensed%20Educator%20Workforce.pdf": {
+   "archive_url": null,
+   "archived": null,
+   "method": "not archived"
+  },
+  "https://wtov9.com/news/local/marshall-county-schools-merges-bus-routes-amid-driver-shortage-shifting-rural-stops-bus-driver-shortageschool-bus-routesroute-consolidationrural-transportationpickup-drop-off-changesfuel-costsstudent-transportationmarshall-county-sch": {
+   "archive_url": "https://web.archive.org/web/20261128160110/https://wtov9.com/news/local/marshall-county-schools-merges-bus-routes-amid-driver-shortage-shifting-rural-stops-bus-driver-shortageschool-bus-routesroute-consolidationrural-transportationpickup-drop-off-changesfuel-costsstudent-transportationmarshall-county-sch",
+   "archived": "2026-11-28",
+   "method": "existing copy"
+  },
+  "https://mynews4.com/news/local/wcsd-bus-driver-shortage-leads-to-longer-rides-for-some-students": {
+   "archive_url": "https://web.archive.org/web/20261128160539/https://mynews4.com/news/local/wcsd-bus-driver-shortage-leads-to-longer-rides-for-some-students",
+   "archived": "2026-11-28",
+   "method": "existing copy"
+  },
+  "https://www.29news.com/2026/11/17/albemarle-schools-ask-families-prepare-possible-bus-disruptions-amid-driver-shortage/": {
+   "archive_url": "https://web.archive.org/web/20261128161218/https://www.29news.com/2026/11/17/albemarle-schools-ask-families-prepare-possible-bus-disruptions-amid-driver-shortage/",
+   "archived": "2026-11-28",
    "method": "saved"
   },
   "https://www.bls.gov/oes/2025/may/oessrci.htm": {
