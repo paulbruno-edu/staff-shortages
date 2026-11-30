@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: update-data
@@ -50,6 +51,7 @@ jobs:
           python scripts/fetch_staffing.py
 
       - name: Commit if the data changed
+        id: commit
         run: |
           if git diff --quiet -- data/; then
             echo "No new data."
@@ -74,6 +76,25 @@ jobs:
             git add data/
             git commit -m "Update national data ($(date -u +%Y-%m-%d))"
             git push
+            echo "committed=true" >> "$GITHUB_OUTPUT"
           else
             echo "Only the timestamp changed; not committing."
           fi
+
+      # Opens a GitHub issue summarizing the new data; GitHub emails the repository
+      # owner about new issues, so a successful update arrives as an email.
+      - name: Announce the new data
+        if: ${{ steps.commit.outputs.committed == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/old /tmp/new
+          for f in national spp staffing; do
+            git show HEAD~1:data/$f.json > /tmp/old/$f.json 2>/dev/null || echo '{}' > /tmp/old/$f.json
+            cp data/$f.json /tmp/new/$f.json
+          done
+          python scripts/summarize_data_update.py /tmp/old /tmp/new > summary.md
+          head -n 1 summary.md > title.txt
+          tail -n +3 summary.md > body.md
+          cat body.md >> "$GITHUB_STEP_SUMMARY"
+          gh issue create --title "$(cat title.txt)" --body-file body.md

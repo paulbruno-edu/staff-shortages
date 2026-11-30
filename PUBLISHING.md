@@ -81,7 +81,7 @@ Open your repository in the browser: in GitHub Desktop, **Repository → View on
 2. Click **Update national data** in the left list, then **Run workflow → Run workflow**.
 3. After a minute or so, a green check means it worked. A red X means it failed. Click it to see the log; failures are usually a temporary BLS or NCES outage, and the site keeps its previous data either way.
 
-From now on it runs every Tuesday and Friday on its own. If a run fails, GitHub emails you.
+From now on it runs every Tuesday and Friday on its own. If a run fails, GitHub emails you. When a run adds new data, it opens a GitHub issue summarizing what changed, and GitHub emails you about that too.
 
 ### 9. Add a free BLS key (recommended)
 

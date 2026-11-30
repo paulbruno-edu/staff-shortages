@@ -33,7 +33,7 @@ It is a static site: plain HTML/CSS/JS, with no build step and no server, hosted
 | `data/composition.json` | Employment composition of state & local education (BLS OEWS, by hand once a year), for the "Who works in state & local education" chart. Separate from `data/states.json` so that updating it does not change the state-data date. |
 | `assets/analytics.js` | GoatCounter visitor counts (no cookies): page views, chart CSV downloads, and clicks on outside links. The site code is set at the top of the file. |
 | `.github/workflows/archive-sources.yml`, `.github/workflows/monthly-checklist.yml`, `scripts/monthly_checklist.py` | Automatic Wayback archiving of newly cited links after each push, and a monthly GitHub issue listing that month's by-hand maintenance (calendar in the script). |
-| `.github/workflows/update-data.yml` | Runs the three fetch scripts on Tuesdays and Fridays and commits only when a value changes. |
+| `.github/workflows/update-data.yml` | Runs the three fetch scripts on Tuesdays and Fridays and commits only when a value changes; after a commit, opens a GitHub issue summarizing the new data (`scripts/summarize_data_update.py`). |
 | `scripts/stamp_dates.py`, `.github/workflows/stamp-dates.yml` | After a push that changes `data/states.json` or `data/state_inventory.json`, sets the file's date (`updated` or `as_of`) to the push date (U.S. Central time), unless it was already changed by hand, and commits it. Pull before editing again. |
 | `PUBLISHING.md` | Step-by-step guide to putting the site online and keeping it updated. |
 
@@ -63,7 +63,7 @@ python scripts/fetch_staffing.py
 
 ## Keeping it current
 
-**National data:** nothing to do. JOLTS is released early each month, and the Action picks it up within a few days. If a fetch fails (an API outage, say), the script exits without touching the data, so the site keeps the last good pull, and GitHub emails you about the failed run. JOLTS revises past months, so the script re-pulls the full history every time.
+**National data:** nothing to do. JOLTS is released early each month, and the Action picks it up within a few days. If a fetch fails (an API outage, say), the script exits without touching the data, so the site keeps the last good pull, and GitHub emails you about the failed run. When new data are committed, the Action opens a GitHub issue listing the new month, headline values, and any revisions; GitHub emails you about it, and you close it once you've looked it over. JOLTS revises past months, so the script re-pulls the full history every time.
 
 **State data:** when a state publishes a new figure, edit `data/states.json`:
 
