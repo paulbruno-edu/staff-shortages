@@ -475,7 +475,7 @@
           "sy": "2026-27",
           "unfilled": 673.4,
           "filled": 58338,
-          "note": "Computed from CERRA Table 5. All 74 districts reporting (75 the year before; CERRA does not say why). Positions rose by about 1,800 FTE from 2025-26 with near-complete coverage in both years."
+          "note": "Computed from CERRA Table 5. All 74 districts responded, compared with 74 of 75 the year before. Positions rose by about 1,800 FTE from 2025-26 with near-complete coverage in both years."
         }
       ],
       "sources": [
@@ -493,14 +493,14 @@
         "counted": "Vacant positions reported by districts at the start of the school year",
         "includes_substitute_covered": "Not stated by CERRA",
         "positions": "Certified teachers plus service staff (librarians, counselors, school psychologists, speech-language pathologists); about 9% of positions are service roles",
-        "timing": "Point in time: beginning of school year (district survey, September to October)",
+        "timing": "Point in time: beginning of school year (district survey; collected September to November in 2026)",
         "denominator": "Authorized FTE excluding vacancies, plus vacancies",
         "unit": "FTE",
         "coverage": "71 to 83 reporting entities, varying by year",
         "timing_short": "Start of school year",
         "substitutes_short": "Not stated"
       },
-      "verification": "Verified directly on 2026-12-12: 2022-23 through 2026-27 in CERRA's 2026-27 data tables, Table 5 (2026-27: 673.35 vacancies, Table 4A+4B total; 58,338.45 positions, Table 1A+1B total; earlier years unchanged from the prior edition). Verified directly on 2026-10-09: 2021-22 in CERRA's 2025-26 data tables, Table 5. Table 5 prints whole numbers for vacancies (e.g., 1,063); the one-decimal values here were carried over from the baseline workbook and agree to rounding."
+      "verification": "Verified directly on 2026-12-12: 2022-23 through 2026-27 in CERRA's 2026-27 data tables, Table 5 (2026-27: 673.35 vacancies, Table 4A+4B total; 58,338.45 positions, Table 1A+1B total; earlier years unchanged from the prior edition). Verified directly on 2026-10-09: 2021-22 in CERRA's 2025-26 data tables, Table 5. For 2021-22 through 2025-26, Table 5 prints whole numbers for vacancies (e.g., 1,063); the one-decimal values here were carried over from the baseline workbook and agree to rounding. The 2026-27 value is CERRA's Table 4A+4B total (673.35), rounded to one decimal."
     },
     {
       "id": "CO",
