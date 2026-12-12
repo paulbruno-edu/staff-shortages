@@ -84,7 +84,7 @@ Where to look each year:
 | Pennsylvania | Late fall/winter | PDE Professional Staff Vacancy workbook (Q1, October 1) for vacancies and the Professional Staff Summary (State_FT+PT, CT column) for classroom teachers, both on the professional and support personnel page. Rate is computed. |
 | Michigan | January | Michigan Teacher Shortage Study (EPIC/MSU), vacancy section: the statewide FTE-weighted rate for the prior fall |
 | Iowa | January | Iowa DOE press release and district spreadsheet on the Teacher Shortage Areas page. **Check the posting window** in the spreadsheet note: the figure covers the *previous* 12 months, so plot it one school year earlier than the press-release label. |
-| South Carolina | Winter/spring | CERRA Educator Supply & Demand data tables (Table 5) |
+| South Carolina | December–spring (2026–27 tables were out by Dec 7, 2026) | CERRA Educator Supply & Demand data tables (Table 5) |
 | Colorado | Spring/summer | CDE Educator Shortage Survey results page and workbook |
 | Nebraska | January | NDE Teacher Vacancy Survey summary |
 | Maryland | February (State Board); October (first-day count) | MSDE State Board workforce presentation for first-day teacher vacancies; the new school year's count is usually announced in October. The October teacher count (the rate's denominator) comes from MSDE's Professional Staff by Assignment report, usually out by spring. Rate is computed. |

@@ -77,6 +77,7 @@ CALENDAR = {
     12: [
         "Virginia: VDOE Positions & Exits rate (December Board of Education meeting).",
         "Pennsylvania: vacancy workbook, if out.",
+        "South Carolina: CERRA Educator Supply & Demand tables, Table 5 (2026-27 tables were out by Dec 7, 2026).",
         "State panels: October JOLTS benchmarks arrive automatically in early December; check they appear.",
     ],
 }

@@ -439,7 +439,7 @@
       "series_label": "South Carolina, teachers and service staff",
       "coverage": "Certified teachers plus service staff (librarians, counselors, school psychologists, speech-language pathologists)",
       "timing": "Beginning of school year (district survey)",
-      "definition": "CERRA's annual Educator Supply and Demand Survey of district personnel directors. Table 5 publishes vacancies and 'positions (authorized FTEs, excluding vacancies)' for each year, so the rate is computed here as vacancies / (positions + vacancies). Both counts include service positions as well as teachers (about 5,200 of the 56,500 positions in 2025-26 are service roles). Coverage varies by year: 71 to 83 reporting entities, and 2021-22 also includes career and technical centers and two state agencies.",
+      "definition": "CERRA's annual Educator Supply and Demand Survey of district personnel directors. Table 5 publishes vacancies and 'positions (authorized FTEs, excluding vacancies)' for each year, so the rate is computed here as vacancies / (positions + vacancies). Both counts include service positions as well as teachers (about 5,200 of the 58,300 positions in 2026-27 are service roles). Coverage varies by year: 71 to 83 reporting entities, and 2021-22 also includes career and technical centers and two state agencies.",
       "points": [
         {
           "sy": "2021-22",
@@ -470,11 +470,21 @@
           "unfilled": 706.2,
           "filled": 56521,
           "note": "Computed from CERRA Table 5. 74 of 75 districts reporting."
+        },
+        {
+          "sy": "2026-27",
+          "unfilled": 673.4,
+          "filled": 58338,
+          "note": "Computed from CERRA Table 5. All 74 districts reporting (75 the year before; CERRA does not say why). Positions rose by about 1,800 FTE from 2025-26 with near-complete coverage in both years."
         }
       ],
       "sources": [
         {
-          "label": "CERRA 2025-26 Supply & Demand data tables (Table 5)",
+          "label": "CERRA 2026-27 Supply & Demand data tables (Table 5)",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5074/Cerra/9b48a117-4a1f-4148-b0ee-a5542ec92800/CR_CERRA-Supply-%26-Demand-Data-Tables-2026-27.pdf"
+        },
+        {
+          "label": "CERRA 2025-26 Supply & Demand data tables (Table 5; source for 2021-22)",
           "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5074/Cerra/a87997b0-e84c-4b5f-9ba5-0f7429b59a95/2025-26-SC-Annual-Educator-Supply-%26-Demand-Data-Tables.pdf"
         }
       ],
@@ -490,7 +500,7 @@
         "timing_short": "Start of school year",
         "substitutes_short": "Not stated"
       },
-      "verification": "Verified directly on 2026-10-09: all five years in CERRA's 2025-26 data tables, Table 5. Table 5 prints whole numbers for vacancies (e.g., 1,063); the one-decimal values here were carried over from the baseline workbook and agree to rounding."
+      "verification": "Verified directly on 2026-12-12: 2022-23 through 2026-27 in CERRA's 2026-27 data tables, Table 5 (2026-27: 673.35 vacancies, Table 4A+4B total; 58,338.45 positions, Table 1A+1B total; earlier years unchanged from the prior edition). Verified directly on 2026-10-09: 2021-22 in CERRA's 2025-26 data tables, Table 5. Table 5 prints whole numbers for vacancies (e.g., 1,063); the one-decimal values here were carried over from the baseline workbook and agree to rounding."
     },
     {
       "id": "CO",
