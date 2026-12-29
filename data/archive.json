@@ -1,6 +1,6 @@
 {
  "_readme": "Wayback Machine copies of the sources the dashboard cites, made by scripts/archive_sources.py. method: 'saved' = a fresh copy was made; 'existing copy' = a new save did not succeed (the site or the Archive's save service declined or timed out), so the most recent earlier copy is used; 'is an archived copy' = the citation itself is a Wayback copy; 'not archived' = no public copy was found (these sources are preserved privately); 'DOI (not archived)' = DOI citations keep their persistent links.",
- "updated": "2026-12-21",
+ "updated": "2026-12-29",
  "links": {
   "https://www.isbe.net/Pages/Unfilled-Positions-Archive.aspx": {
    "archive_url": "https://web.archive.org/web/20261010164735/https://www.isbe.net/Pages/Unfilled-Positions-Archive.aspx",
@@ -380,6 +380,11 @@
   "https://abc3340.com/news/local/alabama-educator-shortages-jump-23-in-latest-statewide-data": {
    "archive_url": "https://web.archive.org/web/20261010172747/https://abc3340.com/news/local/alabama-educator-shortages-jump-23-in-latest-statewide-data",
    "archived": "2026-10-10",
+   "method": "saved"
+  },
+  "https://abc3340.com/news/local/alabama-educator-shortages-reach-four-year-high": {
+   "archive_url": "https://web.archive.org/web/20261229212322/https://abc3340.com/news/local/alabama-educator-shortages-reach-four-year-high",
+   "archived": "2026-12-29",
    "method": "saved"
   },
   "https://aldailynews.com/mixed-progress-on-alabama-teacher-shortages-some-gains-many-gaps/": {
@@ -1210,6 +1215,51 @@
   "https://www.kivitv.com/news/local-news/blaine-county-school-district-faces-bus-driver-shortage-that-could-mean-longer-rides-for-students": {
    "archive_url": "https://web.archive.org/web/20261221195953/https://www.kivitv.com/news/local-news/blaine-county-school-district-faces-bus-driver-shortage-that-could-mean-longer-rides-for-students",
    "archived": "2026-12-21",
+   "method": "saved"
+  },
+  "https://abc3340.com/news/local/alabama-teacher-shortages-lead-to-larger-classes-reliance-on-long-term-substitutes": {
+   "archive_url": "https://web.archive.org/web/20261229212918/https://abc3340.com/news/local/alabama-teacher-shortages-lead-to-larger-classes-reliance-on-long-term-substitutes",
+   "archived": "2026-12-29",
+   "method": "saved"
+  },
+  "https://www.fox10tv.com/2026/12/26/alabama-reports-more-than-3500-educator-shortages-this-school-year/": {
+   "archive_url": "https://web.archive.org/web/20261229213021/https://www.fox10tv.com/2026/12/26/alabama-reports-more-than-3500-educator-shortages-this-school-year/",
+   "archived": "2026-12-29",
+   "method": "saved"
+  },
+  "https://www.wmtw.com/article/freeport-maine-school-district-bus-driver-crisis-after-christmas/74789708": {
+   "archive_url": "https://web.archive.org/web/20261229213049/https://www.wmtw.com/article/freeport-maine-school-district-bus-driver-crisis-after-christmas/74789708",
+   "archived": "2026-12-29",
+   "method": "saved"
+  },
+  "https://www.wgal.com/article/susquehanna-township-meeting-focus-bus-disruptions/74764483": {
+   "archive_url": "https://web.archive.org/web/20261229213241/https://www.wgal.com/article/susquehanna-township-meeting-focus-bus-disruptions/74764483",
+   "archived": "2026-12-29",
+   "method": "saved"
+  },
+  "https://www.wgal.com/article/susquehanna-township-schools-push-address-unacceptable-bus-service/74735900": {
+   "archive_url": "https://web.archive.org/web/20261229213458/https://www.wgal.com/article/susquehanna-township-schools-push-address-unacceptable-bus-service/74735900",
+   "archived": "2026-12-29",
+   "method": "saved"
+  },
+  "https://local21news.com/news/local/susquehanna-township-board-to-address-bus-issues-after-driver-shortage-student-left-transportation-krise": {
+   "archive_url": "https://web.archive.org/web/20261229213605/https://local21news.com/news/local/susquehanna-township-board-to-address-bus-issues-after-driver-shortage-student-left-transportation-krise",
+   "archived": "2026-12-29",
+   "method": "saved"
+  },
+  "https://www.abc27.com/local-news/harrisburg/susquehanna-township-school-board-bus-company-address-continued-concerns-at-meeting/": {
+   "archive_url": null,
+   "archived": null,
+   "method": "not archived"
+  },
+  "https://local21news.com/news/local/parents-seek-accountability-as-school-buses-unable-to-pick-up-some-dauphin-county-students": {
+   "archive_url": "https://web.archive.org/web/20261229213825/https://local21news.com/news/local/parents-seek-accountability-as-school-buses-unable-to-pick-up-some-dauphin-county-students",
+   "archived": "2026-12-29",
+   "method": "saved"
+  },
+  "https://www.wgal.com/article/susquehanna-township-school-district-approve-krise-transportation-contract/68860335": {
+   "archive_url": "https://web.archive.org/web/20261229214131/https://www.wgal.com/article/susquehanna-township-school-district-approve-krise-transportation-contract/68860335",
+   "archived": "2026-12-29",
    "method": "saved"
   },
   "https://www.bls.gov/oes/2025/may/oessrci.htm": {
