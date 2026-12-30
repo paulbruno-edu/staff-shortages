@@ -1268,9 +1268,9 @@
    "method": "saved"
   },
   "https://nces.ed.gov/ccd/tables/202223_summary_2.asp": {
-   "archive_url": null,
-   "archived": null,
-   "method": "not archived"
+   "archive_url": "https://web.archive.org/web/20261031164903/https://nces.ed.gov/ccd/tables/202223_summary_2.asp",
+   "archived": "2026-10-31",
+   "method": "saved"
   },
   "https://nces.ed.gov/ccd/tables/202324_summary_2.asp": {
    "archive_url": "https://web.archive.org/web/20261121043735/https://nces.ed.gov/ccd/tables/202324_summary_2.asp",
