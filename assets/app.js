@@ -604,6 +604,7 @@
     const fig = $('#fig-ratio-staff');
     if (!T || !fig) { if (fig) fig.hidden = true; return; }
     const y0 = T.years[0], y1 = T.years[T.years.length - 1];
+    document.querySelectorAll('.digest-last-fall').forEach((n) => { n.textContent = y1; });
     const years = []; for (let y = y0; y <= y1; y++) years.push(y);
     const at = (arr, y) => { const i = T.years.indexOf(y); return i < 0 ? null : arr[i]; };
     const idx = (arr) => years.map((y) => (at(arr, y) == null ? null : (at(arr, y) / at(arr, y0)) * 100));

@@ -23,6 +23,7 @@ EVERY_MONTH = [
 
 CALENDAR = {
     1: [
+        "NCES Common Core of Data: if a new year of nonfiscal files is out, update the \"Since fall 2022\" note (README, \"Keeping it current\").",
         "Michigan: Michigan Teacher Shortage Study (EPIC/MSU), statewide vacancy rate for the prior fall.",
         "Iowa: Teacher Shortage Areas release and district spreadsheet (check the posting window; plot one school year earlier than the label).",
         "Nebraska: NDE Teacher Vacancy Survey summary.",

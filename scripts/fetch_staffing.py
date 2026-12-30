@@ -13,7 +13,8 @@ Staff and enrollment both come from the NCES Common Core of Data, so the units a
 FTE staff and fall membership, 50 states and DC.
 
 Requires openpyxl. If the download or parse fails, the script exits non-zero and leaves the
-existing data/staffing.json untouched.
+existing data/staffing.json untouched. The same happens if only an older edition than the saved one
+can be downloaded.
 
 Usage:  python scripts/fetch_staffing.py
 """
@@ -56,6 +57,22 @@ def download():
     raise RuntimeError("no edition of Digest Table 213.10 could be downloaded")
 
 
+def check_not_older(ed, last_year):
+    """Stop if this edition is older, or ends earlier, than the data already saved.
+
+    download() falls back to an older edition when a newer one fails to download, which would
+    otherwise move the chart back to an earlier year.
+    """
+    if not os.path.exists(OUT):
+        return
+    with open(OUT, encoding="utf-8") as f:
+        have = json.load(f)
+    have_ed, have_last = have.get("edition", ""), max(have.get("years") or [0])
+    if ed < have_ed or last_year < have_last:
+        raise RuntimeError(f"found edition {ed} (through fall {last_year}), older than the saved {have_ed} "
+                           f"(through fall {have_last}); the newer edition may be temporarily unavailable")
+
+
 def fall_year(label):
     m = re.match(r"Fall (\d{4})", str(label or ""))
     return int(m.group(1)) if m else None
@@ -92,6 +109,7 @@ def main():
     years = sorted(y for y in counts if y in ratios and counts[y]["teachers"] and ratios[y]["teachers"])
     if len(years) < 10:
         raise RuntimeError(f"Table 213.10: only {len(years)} usable years found")
+    check_not_older(ed, years[-1])
 
     def col(k):
         return [round(counts[y][k], 2) if counts[y][k] is not None else None for y in years]

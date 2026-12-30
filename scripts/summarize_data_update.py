@@ -114,6 +114,10 @@ def staffing_section(old, new):
     added = [y for y in new.get("years", []) if y not in old.get("years", [])]
     if added:
         lines.append(f"New year(s): **{', '.join(str(y) for y in added)}**.")
+        lines += ["", f"The chart now runs through fall {max(new['years'])}. **Review by hand** (nothing below changes automatically):",
+                  "- [ ] The \"Since fall 2022\" note, table and small print in `index.html`: keep them while they cover years the Digest does not; revise the starting year, or retire them once the Digest catches up.",
+                  "- [ ] The Methods paragraph and download labels for those newer figures in `index.html`.",
+                  "- [ ] The matching rows in `provenance.html`, including the comparison of the Digest's and the Common Core of Data's fall 2022 totals."]
     if not added and old.get("edition") == new.get("edition"):
         lines.append("Existing values changed; no new year.")
     lines.append("")
