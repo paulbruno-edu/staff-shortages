@@ -26,7 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      # Start from the latest main, not the commit that triggered the run: a run that waited for
+      # an earlier one would otherwise miss its archive.json changes and conflict when pushing.
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
