@@ -239,6 +239,19 @@ table.data tr:last-child td { border-bottom: 0; }
 table.data .dim { color: var(--muted); }
 table.data .group-row th { background: var(--wash); font-size: 13px; font-weight: 600; color: var(--ink-2); }
 table.data tbody + tbody .group-row th { border-top: 2px solid var(--border); }
+/* Narrow screens: each row label sits above its four values, so every year fits without scrolling. */
+@media (max-width: 600px) {
+  #staff-since-table, #staff-since-table caption, #staff-since-table thead, #staff-since-table tbody { display: block; }
+  #staff-since-table tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 6px 10px; border-bottom: 1px solid var(--grid); }
+  #staff-since-table th, #staff-since-table td { padding: 2px; border: 0; }
+  #staff-since-table tbody th { grid-column: 1 / -1; }
+  #staff-since-table thead th:first-child { display: none; }
+  #staff-since-table .num { font-size: 12.5px; }
+  #staff-since-table td.dim { white-space: normal; }
+  #staff-since-table .group-row { background: var(--wash); }
+  #staff-since-table tbody + tbody .group-row { border-top: 2px solid var(--border); }
+  #staff-since-table tbody:last-child tr:last-child { border-bottom: 0; }
+}
 .chart-table { max-height: 380px; overflow: auto; border: 1px solid var(--grid); border-radius: 8px; }
 .chart-table table.data { font-size: 13px; }
 .chart-table thead th { position: sticky; top: 0; background: var(--surface); }
@@ -269,7 +282,7 @@ table.data tbody + tbody .group-row th { border-top: 2px solid var(--border); }
 .limits strong { color: var(--ink); }
 .methods { max-width: 860px; color: var(--ink-2); font-size: 15px; }
 .methods strong { color: var(--ink); }
-.downloads a { white-space: nowrap; }
+.downloads a { white-space: normal; }
 .small { font-size: 13px; color: var(--muted); }
 
 .site-footer { margin-top: 48px; padding: 24px 0 40px; border-top: 1px solid var(--grid); font-size: 14px; color: var(--muted); }
