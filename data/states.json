@@ -210,7 +210,7 @@
       "series_label": "Pennsylvania, teaching",
       "coverage": "Classroom teacher positions",
       "timing": "October 1 snapshot (October 2 in 2023), Professional Staff Vacancy collection",
-      "definition": "PDE's Professional Staff Vacancy collection (PIMS) defines a vacancy as 'an unoccupied position that has been board approved and posted to allow the LEA to proceed through the hiring process.' Positions staffed by long-term or day-to-day substitutes until permanently filled count as vacant (PDE flags them separately), as do positions with no designated staff. Positions held by someone on a Type 01 Emergency Permit count as filled. Rates are computed here, not published by PDE: classroom teacher vacancies (full- and part-time positions) divided by classroom teachers in PDE's Professional Staff Summary on the same snapshot date (full- and part-time headcount) plus the vacancies. Vacancies are positions and teachers are people, so the two units differ (PDE does not say by how much); both are counted on the same date. A few LEAs did not report (6 of 778 in 2025-26). From 2024-25 PDE collects vacancies quarterly; the October quarter is used here to match 2023-24.",
+      "definition": "PDE's Professional Staff Vacancy collection (PIMS) defines a vacancy as 'an unoccupied position that has been board approved and posted to allow the LEA to proceed through the hiring process.' Positions staffed by long-term or day-to-day substitutes until permanently filled count as vacant (PDE flags them separately), as do positions with no designated staff. Positions held by someone on a Type 01 Emergency Permit count as filled. Rates are computed here, not published by PDE: classroom teacher vacancies (full- and part-time positions) divided by classroom teachers in PDE's Professional Staff Summary on the same snapshot date (full- and part-time headcount) plus the vacancies. Vacancies are positions and teachers are people, so the two units differ (PDE does not say by how much); both are counted on the same date. A few LEAs did not report (6 of 778 in 2025-26; 5 of 778 in 2026-27). From 2024-25 PDE collects vacancies quarterly; the October quarter is used here to match 2023-24. The 2026-27 count (1,322) has no rate until PDE publishes its October 2026 Professional Staff Summary.",
       "points": [
         {
           "sy": "2023-24",
@@ -229,12 +229,21 @@
           "unfilled": 1659,
           "filled": 128699,
           "note": "1,632 full-time and 27 part-time classroom teacher vacancies as of Oct. 1, 2025 (Q1); 128,699 classroom teachers (Oct. 1, 2025). Rate computed here."
+        },
+        {
+          "sy": "2026-27",
+          "unfilled": 1322,
+          "note": "1,302 full-time and 20 part-time classroom teacher vacancies as of Oct. 1, 2026 (Q1). No rate: PDE has not yet published its October 2026 count of classroom teachers."
         }
       ],
       "sources": [
         {
           "label": "PDE professional and support personnel data (vacancy files and staff summaries)",
           "url": "https://www.pa.gov/agencies/education/data-and-reporting/school-staff/professional-and-support-personnel"
+        },
+        {
+          "label": "PDE 2026-27 professional staff vacancy report, Q1",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/professional-and-support-personnel/2026-27%20professional%20vacancies%20q1.xlsx"
         },
         {
           "label": "PDE 2025-26 professional staff vacancy report, Q1",
@@ -246,6 +255,7 @@
         }
       ],
       "tier": "snapshot",
+      "panel_note": "2026-27: 1,322 vacancies on October 1; no rate until PDE publishes its October 2026 teacher count.",
       "measure": {
         "counted": "Board-approved, posted positions unoccupied on October 1",
         "includes_substitute_covered": "Yes: positions staffed by long-term or day-to-day substitutes until permanently filled (flagged separately); emergency-permit holders count as filled",
@@ -257,7 +267,7 @@
         "timing_short": "October 1 snapshot",
         "substitutes_short": "Yes, until permanently filled"
       },
-      "verification": "Verified directly on 2026-10-10 against PDE's vacancy workbooks for 2023-24, 2024-25 (Q1) and 2025-26 (Q1) (Summary sheets, Classroom Teachers rows) and PDE's Professional Staff Summary workbooks for the same years (State_FT+PT sheet, CT column)."
+      "verification": "Verified directly on 2026-10-10 against PDE's vacancy workbooks for 2023-24, 2024-25 (Q1) and 2025-26 (Q1) (Summary sheets, Classroom Teachers rows) and PDE's Professional Staff Summary workbooks for the same years (State_FT+PT sheet, CT column). The 2026-27 count was checked on 2027-01-01 against PDE's 2026-27 Q1 vacancy workbook (Summary sheet; the statewide and LEA sheets sum to the same total)."
     },
     {
       "id": "MD",
@@ -318,8 +328,8 @@
           "url": "https://marylandpublicschools.org/stateboard/Documents/2024/0521/Maryland-Teacher-Workforce-Supply-Demand-and-Diversity-A.pdf"
         },
         {
-          "label": "MSDE Professional Staff by Assignment, Race/Ethnicity and Gender, October 2025 (Table 5)",
-          "url": "https://www.marylandpublicschools.org/about/Documents/DCAA/SSP/20252026Staff/2026-Professional-Staff-by-Assignment-Race-Ethnicity-Gender-A.pdf"
+          "label": "MSDE Professional Staff by Assignment, Race/Ethnicity and Gender, October 2025 (Table 5; Internet Archive copy)",
+          "url": "https://web.archive.org/web/20260729223316/https://www.marylandpublicschools.org/about/Documents/DCAA/SSP/20252026Staff/2026-Professional-Staff-by-Assignment-Race-Ethnicity-Gender-A.pdf"
         },
         {
           "label": "Same report, October 2024 (Internet Archive copy)",
