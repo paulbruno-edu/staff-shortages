@@ -1,6 +1,6 @@
 {
  "_readme": "Wayback Machine copies of the sources the dashboard cites, made by scripts/archive_sources.py. method: 'saved' = a fresh copy was made; 'existing copy' = a new save did not succeed (the site or the Archive's save service declined or timed out), so the most recent earlier copy is used; 'is an archived copy' = the citation itself is a Wayback copy; 'not archived' = no public copy was found (these sources are preserved privately); 'DOI (not archived)' = DOI citations keep their persistent links.",
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "links": {
   "https://www.isbe.net/Pages/Unfilled-Positions-Archive.aspx": {
    "archive_url": "https://web.archive.org/web/20261010164735/https://www.isbe.net/Pages/Unfilled-Positions-Archive.aspx",
@@ -57,6 +57,11 @@
    "archived": "2026-10-10",
    "method": "saved"
   },
+  "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/professional-and-support-personnel/2026-27%20professional%20vacancies%20q1.xlsx": {
+   "archive_url": "https://web.archive.org/web/20270101225108/https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/professional-and-support-personnel/2026-27%20professional%20vacancies%20q1.xlsx",
+   "archived": "2027-01-01",
+   "method": "saved"
+  },
   "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/professional-and-support-personnel/2025-26%20professional%20%20staff%20vacancy%20report%20q1.xlsx": {
    "archive_url": "https://web.archive.org/web/20260304130149/https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/professional-and-support-personnel/2025-26%20professional%20%20staff%20vacancy%20report%20q1.xlsx",
    "archived": "2026-03-04",
@@ -82,10 +87,10 @@
    "archived": "2026-07-30",
    "method": "existing copy"
   },
-  "https://www.marylandpublicschools.org/about/Documents/DCAA/SSP/20252026Staff/2026-Professional-Staff-by-Assignment-Race-Ethnicity-Gender-A.pdf": {
+  "https://web.archive.org/web/20260729223316/https://www.marylandpublicschools.org/about/Documents/DCAA/SSP/20252026Staff/2026-Professional-Staff-by-Assignment-Race-Ethnicity-Gender-A.pdf": {
    "archive_url": "https://web.archive.org/web/20260729223316/https://www.marylandpublicschools.org/about/Documents/DCAA/SSP/20252026Staff/2026-Professional-Staff-by-Assignment-Race-Ethnicity-Gender-A.pdf",
    "archived": "2026-07-29",
-   "method": "existing copy"
+   "method": "is an archived copy"
   },
   "https://web.archive.org/web/20250406190144/https://marylandpublicschools.org/about/Documents/DCAA/SSP/20242025Staff/2025-Professional-Staff-by-Assignment-Race-Ethnicity-Gender-A.pdf": {
    "archive_url": "https://web.archive.org/web/20250406190144/https://marylandpublicschools.org/about/Documents/DCAA/SSP/20242025Staff/2025-Professional-Staff-by-Assignment-Race-Ethnicity-Gender-A.pdf",
@@ -1278,14 +1283,14 @@
    "method": "saved"
   },
   "https://nces.ed.gov/ccd/tables/202425_summary_2.asp": {
-   "archive_url": null,
-   "archived": null,
-   "method": "not archived"
+   "archive_url": "https://web.archive.org/web/20270101230248/https://nces.ed.gov/ccd/tables/202425_summary_2.asp",
+   "archived": "2027-01-01",
+   "method": "saved"
   },
   "https://nces.ed.gov/ccd/tables/202526_summary_2.asp": {
-   "archive_url": null,
-   "archived": null,
-   "method": "not archived"
+   "archive_url": "https://web.archive.org/web/20270101230407/https://nces.ed.gov/ccd/tables/202526_summary_2.asp",
+   "archived": "2027-01-01",
+   "method": "saved"
   },
   "https://jhr.uwpress.org/content/42/4/765": {
    "archive_url": "https://web.archive.org/web/20261011181518/https://jhr.uwpress.org/content/42/4/765",
@@ -1323,9 +1328,9 @@
    "method": "not archived"
   },
   "https://nces.ed.gov/ccd/doc/SY_2024-25_Universe_1a_CCD_Nonfiscal_Release_Notes.docx": {
-   "archive_url": null,
-   "archived": null,
-   "method": "not archived"
+   "archive_url": "https://web.archive.org/web/20261217120221/https://nces.ed.gov/ccd/doc/SY_2024-25_Universe_1a_CCD_Nonfiscal_Release_Notes.docx",
+   "archived": "2026-12-17",
+   "method": "saved"
   },
   "https://nces.ed.gov/ccd/doc/SY_2025-26_Universe_1a_CCD_Nonfiscal_Release_Notes.docx": {
    "archive_url": "https://web.archive.org/web/20261218182036/https://nces.ed.gov/ccd/doc/SY_2025-26_Universe_1a_CCD_Nonfiscal_Release_Notes.docx",
