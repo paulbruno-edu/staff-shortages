@@ -242,6 +242,11 @@
    "archived": "2026-10-10",
    "method": "saved"
   },
+  "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/professional-and-support-personnel/act%2035%20report%20final%202026-27.xlsx": {
+   "archive_url": "https://web.archive.org/web/20270102155806/https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/professional-and-support-personnel/act%2035%20report%20final%202026-27.xlsx",
+   "archived": "2027-01-02",
+   "method": "saved"
+  },
   "https://public-edsight.ct.gov/educators/fte-staffing/educator-vacancy-dashboard": {
    "archive_url": "https://web.archive.org/web/20261010171025/https://public-edsight.ct.gov/educators/fte-staffing/educator-vacancy-dashboard",
    "archived": "2026-10-10",
@@ -1318,9 +1323,9 @@
    "method": "saved"
   },
   "https://nces.ed.gov/ccd/doc/SY_2023-24_Universe_1a_CCD_Nonfiscal_Release_Notes.docx": {
-   "archive_url": null,
-   "archived": null,
-   "method": "not archived"
+   "archive_url": "https://web.archive.org/web/20270102160705/https://nces.ed.gov/ccd/doc/SY_2023-24_Universe_1a_CCD_Nonfiscal_Release_Notes.docx",
+   "archived": "2027-01-02",
+   "method": "existing copy"
   },
   "https://nces.ed.gov/ccd/doc/SY_2024-25_Universe_1a_CCD_Nonfiscal_Release_Notes.docx": {
    "archive_url": "https://web.archive.org/web/20261217120221/https://nces.ed.gov/ccd/doc/SY_2024-25_Universe_1a_CCD_Nonfiscal_Release_Notes.docx",
